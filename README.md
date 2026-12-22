@@ -1,6 +1,6 @@
 # AI Engineering Books & System Design Guides
 
-A free educational companion to four technical books by **Dr. Sagar Khatri (Dr. SK)**, for engineers, technology professionals and interview candidates.
+A free educational companion to four technical books by **Dr. SK**, for engineers, technology professionals and interview candidates.
 
 **[Explore the companion website](https://sagar1008kc.github.io/ai-engineering-books/)** · [Author GitHub profile](https://github.com/sagar1008kc)
 
@@ -30,6 +30,6 @@ Learn production AI system design, forward deployed engineering, agentic workflo
 
 ## About this project
 
-This human-led, AI-assisted companion project reflects Dr. Sagar Khatri's original book materials, technical concepts, editorial direction, and publishing decisions. AI tools assisted in developing the website and organizing its educational summaries and illustrative examples, not in establishing authorship of the original books.
+This human-led, AI-assisted companion project reflects Dr. SK's original book materials, technical concepts, editorial direction, and publishing decisions. AI tools assisted in developing the website and organizing its educational summaries and illustrative examples, not in establishing authorship of the original books.
 
 The resources are provided for personal educational use and independent learning. Readers should validate examples for real-world deployments and are welcome to share constructive feedback through [GitHub Issues](https://github.com/sagar1008kc/ai-engineering-books/issues). All rights to the original book text, cover artwork, and full manuscripts are reserved by the author. No permission to redistribute or republish the books is granted. Product names are used for identification only; no affiliation or endorsement is implied.
