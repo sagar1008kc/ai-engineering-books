@@ -1,6 +1,6 @@
 # AI Engineering Books & System Design Guides
 
-Public educational companion to four technical books by **Dr. Sagar Khatri (Dr. SK)**.
+A free educational companion to four technical books by **Dr. Sagar Khatri (Dr. SK)**, for engineers, technology professionals and interview candidates.
 
 **[Explore the companion website](https://sagar1008kc.github.io/ai-engineering-books/)** · [Author GitHub profile](https://github.com/sagar1008kc)
 
@@ -28,11 +28,11 @@ Learn production AI system design, forward deployed engineering, agentic workflo
 - [AI-powered software engineer interview: how to demonstrate engineering judgment](https://sagar1008kc.github.io/ai-engineering-books/resources/ai-coding-agent-interview/) — Prepare for AI-era coding interviews with specification, tool supervision, verification, and principled communication.
 - [Cloud security interview: identity, logging and shared responsibility](https://sagar1008kc.github.io/ai-engineering-books/resources/cloud-security-interview/) — Explain identity-first cloud security, data protection, monitoring, and practical incident response trade-offs for interview scenarios.
 
-## Repository layout
+## Human-led, AI-assisted development
 
-- `docs/`: static GitHub Pages site, with individual book and resource pages.
-- `docs/assets/covers/`: original author-provided book cover artwork.
-- `docs/sitemap.xml`: canonical URLs for search engine discovery.
+This companion project is led by Dr. Sagar Khatri, who provided the original book materials, selected the technical concepts, and set the editorial direction and publishing decisions. AI tools assisted with building the website, organizing the learning paths, and drafting educational summaries and illustrative examples. This acknowledgment applies to the companion website and repository, not to the authorship of the original books.
+
+The guides are intended to support independent learning and engineering judgment. Readers are encouraged to validate examples against their own requirements and share constructive feedback through [GitHub Issues](https://github.com/sagar1008kc/ai-engineering-books/issues).
 
 ## Usage and rights
 
