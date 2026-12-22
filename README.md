@@ -10,10 +10,10 @@ Learn production AI system design, forward deployed engineering, agentic workflo
 
 | Book | Technical focus | Full book |
 | --- | --- | --- |
-| [AI Forward Deployed Engineering](docs/books/ai-forward-deployed-engineering/index.html) | Customer discovery, Enterprise RAG, MCP & A2A, Agentic systems | [Amazon](https://www.amazon.com/dp/B0HFDRCFGW) |
-| [Load-Bearing AI Agents](docs/books/load-bearing-ai-agents/index.html) | Agent harnesses, Budgets & breakers, Trajectory evals, Observability | [Amazon](https://www.amazon.com/dp/B0HX4MN6CJ) |
-| [The AI-Powered Software Engineer](docs/books/ai-powered-software-engineer/index.html) | AI-assisted coding, Specification, Tests, Code review | [Amazon](https://www.amazon.com/dp/B0F5NSJJBH) |
-| [Cybersecurity Interview Handbook](docs/books/cybersecurity-interview-handbook/index.html) | Zero Trust, Cloud security, SIEM & SOAR, Incident response | [Amazon](https://www.amazon.com/dp/B0F4NS4LK6) |
+| [AI Forward Deployed Engineering](https://sagar1008kc.github.io/ai-engineering-books/books/ai-forward-deployed-engineering/) | Customer discovery, Enterprise RAG, MCP & A2A, Agentic systems | [Amazon](https://www.amazon.com/dp/B0HFDRCFGW) |
+| [Load-Bearing AI Agents](https://sagar1008kc.github.io/ai-engineering-books/books/load-bearing-ai-agents/) | Agent harnesses, Budgets & breakers, Trajectory evals, Observability | [Amazon](https://www.amazon.com/dp/B0HX4MN6CJ) |
+| [The AI-Powered Software Engineer](https://sagar1008kc.github.io/ai-engineering-books/books/ai-powered-software-engineer/) | AI-assisted coding, Specification, Tests, Code review | [Amazon](https://www.amazon.com/dp/B0F5NSJJBH) |
+| [Cybersecurity Interview Handbook](https://sagar1008kc.github.io/ai-engineering-books/books/cybersecurity-interview-handbook/) | Zero Trust, Cloud security, SIEM & SOAR, Incident response | [Amazon](https://www.amazon.com/dp/B0F4NS4LK6) |
 
 ## Free technical learning guides
 
@@ -28,23 +28,11 @@ Learn production AI system design, forward deployed engineering, agentic workflo
 - [AI-powered software engineer interview: how to demonstrate engineering judgment](https://sagar1008kc.github.io/ai-engineering-books/resources/ai-coding-agent-interview/) — Prepare for AI-era coding interviews with specification, tool supervision, verification, and principled communication.
 - [Cloud security interview: identity, logging and shared responsibility](https://sagar1008kc.github.io/ai-engineering-books/resources/cloud-security-interview/) — Explain identity-first cloud security, data protection, monitoring, and practical incident response trade-offs for interview scenarios.
 
-
 ## Repository layout
 
 - `docs/`: static GitHub Pages site, with individual book and resource pages.
 - `docs/assets/covers/`: original author-provided book cover artwork.
 - `docs/sitemap.xml`: canonical URLs for search engine discovery.
-
-## Publish on GitHub Pages
-
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select `main` and `/docs`, then Save.
-4. Check the deployment in **Actions** and open the Pages link once it succeeds.
-5. In Google Search Console, add the URL-prefix property `https://sagar1008kc.github.io/ai-engineering-books/`. When prompted, place the provided verification HTML file in `docs/` and commit it, then click Verify.
-6. Submit `sitemap.xml` under Sitemaps. Inspect key URLs using URL Inspection and request indexing when available.
-
-Google indexing and search placement depend on many factors; neither GitHub Pages nor a sitemap guarantees ranking. Share useful guides in relevant communities, link them from your author profiles, and expand the collection with original technical examples over time.
 
 ## Usage and rights
 
