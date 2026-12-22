@@ -1,0 +1,9 @@
+# Never commit source manuscripts, private drafts, local credentials or extraction files.
+*.pdf
+*.epub
+.env
+.env.*
+private_work/
+upload/
+__pycache__/
+.DS_Store
