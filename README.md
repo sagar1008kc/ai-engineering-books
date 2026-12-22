@@ -28,12 +28,8 @@ Learn production AI system design, forward deployed engineering, agentic workflo
 - [AI-powered software engineer interview: how to demonstrate engineering judgment](https://sagar1008kc.github.io/ai-engineering-books/resources/ai-coding-agent-interview/) — Prepare for AI-era coding interviews with specification, tool supervision, verification, and principled communication.
 - [Cloud security interview: identity, logging and shared responsibility](https://sagar1008kc.github.io/ai-engineering-books/resources/cloud-security-interview/) — Explain identity-first cloud security, data protection, monitoring, and practical incident response trade-offs for interview scenarios.
 
-## Human-led, AI-assisted development
+## About this project
 
-This companion project is led by Dr. Sagar Khatri, who provided the original book materials, selected the technical concepts, and set the editorial direction and publishing decisions. AI tools assisted with building the website, organizing the learning paths, and drafting educational summaries and illustrative examples. This acknowledgment applies to the companion website and repository, not to the authorship of the original books.
+This human-led, AI-assisted companion project reflects Dr. Sagar Khatri's original book materials, technical concepts, editorial direction, and publishing decisions. AI tools assisted in developing the website and organizing its educational summaries and illustrative examples, not in establishing authorship of the original books.
 
-The guides are intended to support independent learning and engineering judgment. Readers are encouraged to validate examples against their own requirements and share constructive feedback through [GitHub Issues](https://github.com/sagar1008kc/ai-engineering-books/issues).
-
-## Usage and rights
-
-The companion guides and cover artwork are provided for personal educational reading. Original book text, cover art, and full manuscripts are reserved by the author. This repository does not distribute complete books or grant rights to republish them. Examples are illustrative and should be validated for real deployments. Product names are used for identification; no affiliation or endorsement is implied.
+The resources are provided for personal educational use and independent learning. Readers should validate examples for real-world deployments and are welcome to share constructive feedback through [GitHub Issues](https://github.com/sagar1008kc/ai-engineering-books/issues). All rights to the original book text, cover artwork, and full manuscripts are reserved by the author. No permission to redistribute or republish the books is granted. Product names are used for identification only; no affiliation or endorsement is implied.
